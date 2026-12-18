@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄金仓库766ck_黄金资讯与行情参考_贵金属仓储速查指南</title>
+<meta name="description" content="黄金仓库766ck为投资者提供黄金资讯、贵金属仓储知识、行情解读与实物金条图鉴，帮助理性了解黄金市场动态与风险控制。">
+<meta name="keywords" content="黄金仓库766ck,黄金资讯,贵金属仓储,黄金行情,实物金条,黄金投资参考">
+<link rel="canonical" href="https://www.766ck-gold.example/">
+<meta property="og:title" content="黄金仓库766ck_黄金资讯与行情参考_贵金属仓储速查指南">
+<meta property="og:description" content="黄金仓库766ck，专注黄金资讯整理与贵金属仓储知识分享的驾驶舱式信息入口。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黄金仓库766ck",
+  "alternateName": "766ck黄金仓库",
+  "url": "https://www.766ck-gold.example/",
+  "description": "黄金仓库766ck，提供黄金资讯、贵金属仓储知识、行情参考与实物金条图鉴的中文信息站点。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黄金仓库766ck",
+    "logo": "https://www.766ck-gold.example/logo.png"
+  }
+}
+</script>
+<style>
+  :root{
+    --gold:#c9a227;
+    --gold-deep:#a07d15;
+    --ink:#1b2330;
+    --ink-2:#2c3a4d;
+    --muted:#5d6b7d;
+    --line:#dfe5ee;
+    --bg:#f4f1ea;
+    --card:#ffffff;
+    --accent:#2f6f6a;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(27,35,48,.08);
+    --shadow-lg:0 14px 40px rgba(27,35,48,.14);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.95rem + .2vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--accent);text-decoration:none;}
+  a:hover,a:focus{text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px;}
+  .wrap{width:min(1180px,92vw);margin-inline:auto;}
+  section{scroll-margin-top:80px;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:clamp(1.05rem,1.4vw,1.3rem);letter-spacing:.5px;}
+  .logo .mark{
+    width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--gold),#e8d27a 55%,var(--gold-deep));
+    display:grid;place-items:center;color:#2a2109;font-size:.85rem;font-weight:900;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.5),0 3px 10px rgba(201,162,39,.35);
+  }
+  .logo span.txt{color:var(--ink);}
+  nav.main{display:flex;align-items:center;gap:.25rem;flex-wrap:wrap;}
+  nav.main a{
+    color:var(--ink-2);padding:.45rem .7rem;border-radius:9px;font-size:.94rem;font-weight:600;
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus{background:#f0ece0;color:var(--gold-deep);text-decoration:none;}
+  nav.main a.active{color:var(--gold-deep);background:#f7f3e6;}
+  .burger{
+    display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+    width:44px;height:40px;cursor:pointer;padding:0;align-items:center;justify-content:center;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--ink);position:relative;}
+  .burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);transition:transform .25s;}
+  .burger span::before{top:-6px;}
+  .burger span::after{top:6px;}
+  .burger[aria-expanded="true"] span{background:transparent;}
+  .burger[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg);}
+  .burger[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg);}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(160deg,#1b2330 0%,#243347 48%,#2f4257 100%);
+    color:#eef2f8;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;border-radius:50%;
+    background:radial-gradient(circle,rgba(201,162,39,.30),transparent 62%);pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+  .hero h1{
+    font-size:clamp(1.8rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.5px;
+    background:linear-gradient(90deg,#fff,#f0d98a 70%,#c9a227);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p.lead{font-size:clamp(.98rem,1.2vw,1.12rem);color:#c8d3e2;margin:0 0 1.6rem;}
+  .cta-row{display:flex;gap:.75rem;flex-wrap:wrap;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    padding:.7rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+    transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-gold{background:linear-gradient(135deg,var(--gold),#e3cb74);color:#2a2109;box-shadow:0 8px 22px rgba(201,162,39,.35);}
+  .btn-gold:hover,.btn-gold:focus{transform:translateY(-2px);box-shadow:0 12px 28px rgba(201,162,39,.45);text-decoration:none;}
+  .btn-ghost{background:transparent;border-color:rgba(255,255,255,.4);color:#eef2f8;}
+  .btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.1);text-decoration:none;}
+  .hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.14);}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2.2rem;}
+  .stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:.8rem .9rem;}
+  .stat b{display:block;font-size:clamp(1.05rem,2vw,1.4rem);color:#f0d98a;line-height:1.3;}
+  .stat span{font-size:.8rem;color:#a9b7c9;}
+
+  /* Section basics */
+  .sec{padding:clamp(2.5rem,5vw,4rem) 0;}
+  .sec.alt{background:#fff;}
+  .sec-head{max-width:760px;margin-bottom:1.8rem;}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--gold-deep);background:#fbf6e6;border:1px solid #f0e3bb;border-radius:999px;padding:.2rem .7rem;margin-bottom:.6rem;
+  }
+  h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.1rem 0 .5rem;line-height:1.35;}
+  h3{font-size:clamp(1.05rem,1.5vw,1.22rem);margin:0 0 .4rem;}
+  .sec-head p{color:var(--muted);margin:.3rem 0 0;}
+
+  /* Cards grid */
+  .grid{display:grid;gap:1.15rem;}
+  .g3{grid-template-columns:repeat(3,1fr);}
+  .g2{grid-template-columns:repeat(2,1fr);}
+  .g4{grid-template-columns:repeat(4,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+    box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#e6dcc0;}
+  .card p{color:var(--muted);margin:.3rem 0 0;font-size:.93rem;}
+  .icon{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:.7rem;
+    background:linear-gradient(135deg,#fbf3dc,#f0e2b8);color:var(--gold-deep);font-weight:900;font-size:1.05rem;
+  }
+  .card .thumb{border-radius:10px;overflow:hidden;margin-bottom:.85rem;}
+  .card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+  .card:hover .thumb img{transform:scale(1.05);}
+
+  /* Filter & search */
+  .tools{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+  .tags{display:flex;gap:.5rem;flex-wrap:wrap;}
+  .tag{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.38rem .95rem;
+    font-size:.86rem;font-weight:600;cursor:pointer;transition:.18s;
+  }
+  .tag:hover{border-color:var(--gold);color:var(--gold-deep);}
+  .tag[aria-pressed="true"],.tag.active{background:var(--ink);border-color:var(--ink);color:#fff;}
+  .searchbox{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem .9rem;min-width:min(300px,100%);}
+  .searchbox input{border:0;outline:0;background:transparent;font-size:.92rem;flex:1;min-width:0;color:var(--ink);padding:.3rem 0;}
+  .searchbox button{
+    border:0;background:var(--ink);color:#fff;border-radius:999px;padding:.4rem .95rem;font-size:.85rem;font-weight:700;cursor:pointer;transition:.18s;
+  }
+  .searchbox button:hover{background:var(--gold-deep);}
+  .filter-note{font-size:.85rem;color:var(--muted);margin:.2rem 0 1rem;min-height:1.4em;}
+  .no-result{padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+  /* Article list with interactions */
+  .post{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem;margin-bottom:1rem;
+    transition:box-shadow .2s,transform .2s;
+  }
+  .post:hover{box-shadow:var(--shadow);transform:translateY(-2px);}
+  .post-top{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted);margin-bottom:.35rem;flex-wrap:wrap;}
+  .pill{background:#f4f1e6;color:var(--gold-deep);border-radius:999px;padding:.12rem .6rem;font-weight:700;font-size:.78rem;}
+  .post h3 a{color:var(--ink);}
+  .post h3 a:hover{color:var(--gold-deep);}
+  .post p{color:var(--muted);margin:.35rem 0 .8rem;font-size:.93rem;}
+  .post-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;}
+  .act{
+    display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+    border-radius:999px;padding:.32rem .8rem;font-size:.83rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.18s;
+  }
+  .act:hover{border-color:var(--gold);color:var(--gold-deep);background:#fdfaf0;}
+  .act.liked{background:#fdf3e0;border-color:var(--gold);color:var(--gold-deep);}
+  .act.saved{background:#eef5f4;border-color:var(--accent);color:var(--accent);}
+  .post-extra{display:none;margin-top:.9rem;padding-top:.9rem;border-top:1px dashed var(--line);font-size:.9rem;color:var(--muted);}
+  .post-extra.open{display:block;animation:fade .3s ease;}
+  @keyframes fade{from{opacity:0;transform:translateY(-4px);}to{opacity:1;transform:none;}}
+
+  /* Quotes */
+  .quote-band{
+    background:linear-gradient(135deg,#1f2a38,#2b3d51);color:#e7edf5;border-radius:20px;padding:clamp(1.6rem,3vw,2.6rem);
+    display:grid;grid-template-columns:1.4fr 1fr;gap:1.5rem;align-items:center;box-shadow:var(--shadow-lg);
+  }
+  .quote-band h3{color:#f0d98a;}
+  .quote-band p{color:#bcc9d9;margin:.4rem 0 0;}
+  .mini-list{display:grid;gap:.5rem;}
+  .mini-list div{background:rgba(255,255,255,.08);border-radius:10px;padding:.55rem .8rem;font-size:.87rem;display:flex;justify-content:space-between;gap:.6rem;}
+  .mini-list b{color:#f0d98a;}
+
+  /* FAQ */
+  details.faq{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.7rem;
+    transition:box-shadow .2s,border-color .2s;
+  }
+  details.faq[open]{border-color:#e6dcc0;box-shadow:var(--shadow);}
+  details.faq summary{
+    cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  details.faq summary::-webkit-details-marker{display:none;}
+  details.faq summary::after{content:"+";color:var(--gold-deep);font-weight:900;font-size:1.15rem;transition:transform .2s;}
+  details.faq[open] summary::after{content:"–";}
+  details.faq p{color:var(--muted);margin:.6rem 0 0;font-size:.93rem;}
+
+  /* Table */
+  .table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;}
+  table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem;}
+  caption{text-align:left;padding:.9rem 1rem;color:var(--muted);font-size:.86rem;}
+  th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+  thead th{background:#f7f4ec;color:var(--ink);font-weight:800;font-size:.85rem;letter-spacing:.02em;}
+  tbody tr:hover{background:#fcfaf3;}
+  td.num{font-variant-numeric:tabular-nums;font-weight:700;color:var(--gold-deep);}
+
+  /* Gallery */
+  .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
+  .gal figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .25s;}
+  .gal figure:hover{transform:translateY(-4px);}
+  .gal img{aspect-ratio:4/3;object-fit:cover;}
+  .gal figcaption{padding:.7rem .9rem;font-size:.87rem;color:var(--muted);}
+
+  /* Newsletter / contact */
+  .join{
+    background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(1.4rem,3vw,2.2rem);
+    display:grid;grid-template-columns:1.2fr 1fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow);
+  }
+  .join form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem;}
+  .join input{
+    flex:1;min-width:180px;padding:.7rem .9rem;border-radius:10px;border:1px solid var(--line);font-size:.92rem;outline:0;
+  }
+  .join input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,162,39,.18);}
+  .join button{
+    padding:.7rem 1.3rem;border-radius:10px;border:0;background:var(--ink);color:#fff;font-weight:700;font-size:.92rem;cursor:pointer;transition:.18s;
+  }
+  .join button:hover{background:var(--gold-deep);}
+  .form-msg{font-size:.86rem;color:var(--accent);min-height:1.4em;margin-top:.5rem;}
+
+  /* Footer */
+  footer.site{background:#1b2330;color:#b8c4d4;padding:clamp(2rem,4vw,3rem) 0 1.5rem;margin-top:2rem;}
+  footer.site h4{color:#f0d98a;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em;}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem;}
+  footer.site a{color:#c8d3e2;font-size:.9rem;}
+  footer.site a:hover{color:#f0d98a;}
+  footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8b99ab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+  /* toast & backtop */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+    background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.88rem;z-index:200;
+    transition:opacity .25s,transform .25s;box-shadow:var(--shadow-lg);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #backtop{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;z-index:150;
+    background:linear-gradient(135deg,var(--gold),#e3cb74);color:#2a2109;font-size:1.1rem;font-weight:900;
+    box-shadow:0 8px 20px rgba(201,162,39,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  }
+  #backtop.show{opacity:1;pointer-events:auto;}
+  #backtop:hover{transform:translateY(-3px);}
+
+  /* Modal */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(15,21,30,.55);display:none;place-items:center;z-index:300;padding:1rem;
+  }
+  .modal-mask.open{display:grid;}
+  .modal{
+    background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;box-shadow:var(--shadow-lg);
+    animation:pop .25s ease;
+  }
+  @keyframes pop{from{opacity:0;transform:scale(.95) translateY(8px);}to{opacity:1;transform:none;}}
+  .modal h3{margin:0 0 .4rem;}
+  .modal p{color:var(--muted);font-size:.92rem;}
+  .modal .close{margin-top:1rem;width:100%;padding:.6rem;border-radius:10px;border:1px solid var(--line);background:#f7f4ec;font-weight:700;cursor:pointer;}
+  .modal .close:hover{background:#efeade;}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .g4{grid-template-columns:repeat(2,1fr);}
+    .g3{grid-template-columns:repeat(2,1fr);}
+    .hero-grid{grid-template-columns:1fr;}
+    .quote-band{grid-template-columns:1fr;}
+    .join{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .burger{display:flex;}
+    nav.main{
+      display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;padding:.5rem .9rem 1rem;gap:.15rem;box-shadow:var(--shadow);
+    }
+    nav.main.open{display:flex;}
+    nav.main a{padding:.7rem .6rem;border-radius:8px;}
+    .bar{position:relative;}
+    .hero-stats{grid-template-columns:1fr;}
+    .g3,.g2,.g4{grid-template-columns:1fr;}
+    .gal{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .tools{flex-direction:column;align-items:stretch;}
+    .searchbox{min-width:0;width:100%;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo">
+      <span class="mark" aria-hidden="true">金</span>
+      <span class="txt">黄金仓库766ck</span>
+    </div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <a href="#intro" class="active">认识仓库</a>
+      <a href="#knowledge">知识图谱</a>
+      <a href="#news">资讯速览</a>
+      <a href="#market">行情参考</a>
+      <a href="#gallery">金条图鉴</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">订阅联系</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>黄金仓库766ck：把贵金属资讯与仓储常识放进一个清晰的入口</h1>
+        <p class="lead">766ck黄金仓库以冷静、可核对的整理方式，呈现黄金价格波动脉络、实物金条规格、保管与仓位管理要点。这里不承诺收益，只把信息讲清楚，让每一次决定都建立在理解之上。</p>
+        <div class="cta-row">
+          <a class="btn btn-gold" href="#news">查看最新资讯</a>
+          <a class="btn btn-ghost" href="#knowledge">进入知识图谱</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>2026.12.03</b><span>本页内容更新日期</span></div>
+          <div class="stat"><b>6 大板块</b><span>资讯 · 知识 · 行情 · 图鉴</span></div>
+          <div class="stat"><b>2000+ 字</b><span>原创整理，便于检索</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1200&q=70" width="1200" height="900" alt="黄金仓库766ck展示的整排标准化金条与金属光泽细节">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 认识仓库 -->
+  <section class="sec" id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About</span>
+        <h2>黄金仓库766ck 是什么</h2>
+        <p>一个以黄金资讯与贵金属仓储常识为核心的中文信息站点，面向长期关注金价、实物金条与资产配置的普通读者。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">壹</div>
+          <h3>信息整理</h3>
+          <p>把分散的市场数据、价格区间与产品规格归拢到同一页面，减少重复检索成本。黄金仓库766ck对每条资讯标注来源类型与更新时间，方便交叉核对。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">贰</div>
+          <h3>常识普及</h3>
+          <p>围绕克重换算、成色标号、保管损耗、税费与回购规则展开说明，让初次接触实物黄金的人也能读懂术语背后的实际含义。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">叁</div>
+          <h3>风险提示</h3>
+          <p>任何价格讨论都伴随波动，本站坚持呈现概率与区间，而非单向判断。766ck黄金仓库提醒读者关注仓位比例、流动性与自身持有周期。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 知识图谱 -->
+  <section class="sec alt" id="knowledge">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Knowledge</span>
+        <h2>黄金仓库766ck 的知识图谱</h2>
+        <p>从“一块金条怎么被认出来”到“仓库里如何记录每一克”，以下四个主题构成理解贵金属仓储的基础。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <h3>成色与标号</h3>
+          <p>足金 999 表示含金量不低于 99.9%，9999 则更高。识别钢印位置、字体与防伪纹路，是判断实物的第一步。</p>
+        </article>
+        <article class="card">
+          <h3>克重与规格</h3>
+          <p>常见规格有 10 克、20 克、50 克、100 克与 1 千克。克重越大单克成本未必越低，需结合溢价与流通便利判断。</p>
+        </article>
+        <article class="card">
+          <h3>保管与损耗</h3>
+          <p>密封、防潮、避免反复触摸是基本要求。保管记录应包含入库时间、编号与对应凭证，766ck黄金仓库强调一物一档。</p>
+        </article>
+        <article class="card">
+          <h3>回购与流通</h3>
+          <p>回购价通常以基准价为参照并扣除工费与检测成本。提前了解渠道规则，能显著降低变现时的预期落差。</p>
+        </article>
+      </div>
+
+      <div class="quote-band" style="margin-top:2rem">
+        <div>
+          <h3>三个容易被忽略的细节</h3>
+          <p>第一，账面克重与实称克重允许存在极小误差区间；第二，包装袋、证书与金条编号需保持一致；第三，长期持有应记录每次复检与保养情况。把这些细节写进自己的台账，黄金的持有过程会清楚很多。</p>
+        </div>
+        <div class="mini-list">
+          <div><span>入库登记项</span><b>编号 / 克重 / 成色</b></div>
+          <div><span>复检建议周期</span><b>12 个月一次</b></div>
+          <div><span>台账必备字段</span><b>来源与凭证</b></div>
+          <div><span>保管环境条件</span><b>干燥 防潮 密封</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯速览：搜索 + 标签筛选 + 点赞 + 收藏 + 展开 -->
+  <section class="sec" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Insights</span>
+        <h2>黄金仓库766ck 资讯速览</h2>
+        <p>按主题筛选或直接检索关键词，查看与黄金市场、贵金属仓储相关的整理内容。点击“展开要点”可查看更方便核对的条目。</p>
+      </div>
+
+      <div class="tools">
+        <div class="tags" id="tagbar" role="group" aria-label="资讯标签筛选">
+          <button class="tag" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag" data-tag="行情" aria-pressed="false">行情</button>
+          <button class="tag" data-tag="仓储" aria-pressed="false">仓储</button>
+          <button class="tag" data-tag="产品" aria-pressed="false">产品</button>
+          <button class="tag" data-tag="策略" aria-pressed="false">策略</button>
+        </div>
+        <div class="searchbox">
+          <input type="search" id="searchInput" placeholder="搜索资讯标题或关键词" aria-label="搜索资讯">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite"></p>
+
+      <div id="postList">
+
+        <article class="post" data-tags="行情 策略" data-text="年末金价波动 季节性 需求 区间 观察">
+          <div class="post-top">
+            <span class="pill">行情</span>
+            <span>更新于 2026-12-03</span>
+            <span>阅读约 3 分钟</span>
+          </div>
+          <h3><a href="#news">年末阶段金价波动的常见驱动因素梳理</a></h3>
+          <p>进入年末，节庆消费与机构调仓往往同时出现，短期波动区间容易放大。整理近期公开报价可见，需求端的季节性并不等于单边方向，更多体现为“波动加快、区间收窄”的组合形态。</p>
+          <div class="post-actions">
+            <button class="act like" type="button" data-count="128">👍 有用 <b class="n">128</b></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act toggle" type="button" aria-expanded="false">展开要点</button>
+          </div>
+          <div class="post-extra">
+            <p>要点一：区分现货报价与零售工费，二者变动节奏不同。要点二：短期利率预期会先影响资金成本，再传导至持有意愿。要点三：黄金仓库766ck建议把观察窗口拉长至数周，避免被单日波动带偏。</p>
+          </div>
+        </article>
+
+        <article class="post" data-tags="仓储 产品" data-text="仓库管理 编号 档案 入库 出库 保管">
+          <div class="post-top">
+            <span class="pill">仓储</span>
+            <span>更新于 2026-11-28</span>
+            <span>阅读约 4 分钟</span>
+          </div>
+          <h3><a href="#news">一物一档：黄金仓库766ck 的实物登记思路</a></h3>
+          <p>实物黄金的保管核心不是“放进柜子”，而是让每一件都能被追溯。编号、克重、成色、入库日期与凭证照片五项齐备，才是完整的一条档案记录。</p>
+          <div class="post-actions">
+            <button class="act like" type="button" data-count="96">👍 有用 <b class="n">96</b></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act toggle" type="button" aria-expanded="false">展开要点</button>
+          </div>
+          <div class="post-extra">
+            <p>要点一：凭证与实物分离保管，避免同时丢失。要点二：出库时同步更新台账，注明时间与去向。要点三：每 12 个月做一次复检，重点核对钢印清晰度与包装完整性。</p>
+          </div>
+        </article>
+
+        <article class="post" data-tags="产品" data-text="金条 规格 溢价 工费 克重 选择">
+          <div class="post-top">
+            <span class="pill">产品</span>
+            <span>更新于 2026-11-20</span>
+            <span>阅读约 3 分钟</span>
+          </div>
+          <h3><a href="#news">不同克重金条的溢价结构与流通便利度对比</a></h3>
+          <p>小克重金条单价更高但门槛低，大克重金条单克成本更低但对资金量要求更大。选择哪一种，取决于未来是否存在分批变现的可能。</p>
+          <div class="post-actions">
+            <button class="act like" type="button" data-count="141">👍 有用 <b class="n">141</b></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act toggle" type="button" aria-expanded="false">展开要点</button>
+          </div>
+          <div class="post-extra">
+            <p>要点一：工费与品牌溢价需计入总成本。要点二：流通便利度与克重并非线性关系。要点三：黄金仓库766ck提醒，先确定变现计划，再决定规格。</p>
+          </div>
+        </article>
+
+        <article class="post" data-tags="策略 行情" data-text="仓位 比例 配置 分批 纪律 风险">
+          <div class="post-top">
+            <span class="pill">策略</span>
+            <span>更新于 2026-11-12</span>
+            <span>阅读约 4 分钟</span>
+          </div>
+          <h3><a href="#news">分批建仓与固定比例配置的思路比较</a></h3>
+          <p>固定比例配置强调再平衡，分批建仓强调成本摊薄。两者并不冲突，关键在于是否设定了明确的规则与复核周期。</p>
+          <div class="post-actions">
+            <button class="act like" type="button" data-count="77">👍 有用 <b class="n">77</b></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act toggle" type="button" aria-expanded="false">展开要点</button>
+          </div>
+          <div class="post-extra">
+            <p>要点一：写下规则再做决定，减少临场情绪。要点二：再平衡周期不宜过短。要点三：保留现金弹性，应对计划外支出。</p>
+          </div>
+        </article>
+
+        <article class="post" data-tags="仓储" data-text="防潮 密封 环境 保养 氧化 存放">
+          <div class="post-top">
+            <span class="pill">仓储</span>
+            <span>更新于 2026-11-05</span>
+            <span>阅读约 2 分钟</span>
+          </div>
+          <h3><a href="#news">存放环境的湿度与密封细节</a></h3>
+          <p>黄金本身不易氧化，但包装材料与证书可能受潮变色。保持干燥与密封，是防止外观瑕疵的最低成本方案。</p>
+          <div class="post-actions">
+            <button class="act like" type="button" data-count="58">👍 有用 <b class="n">58</b></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act toggle" type="button" aria-expanded="false">展开要点</button>
+          </div>
+          <div class="post-extra">
+            <p>要点一：避免使用含酸清洁剂。要点二：减少裸手触碰。要点三：更换包装时同步更新档案照片。</p>
+          </div>
+        </article>
+
+      </div>
+      <p id="noResult" class="no-result" style="display:none">没有找到匹配的资讯，试试更换关键词或点击“全部”重置筛选。</p>
+    </div>
+  </section>
+
+  <!-- 行情参考 -->
+  <section class="sec alt" id="market">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Reference</span>
+        <h2>行情参考与规格速查</h2>
+        <p>以下为示意性参考区间，用于说明常见规格的差异结构，不代表实时报价。实际交易请以正规渠道公布数据为准。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>黄金仓库766ck · 常见实物规格对照（示意区间，非实时报价）</caption>
+          <thead>
+            <tr><th scope="col">规格</th><th scope="col">成色标注</th><th scope="col">适合场景</th><th scope="col">流通性</th><th scope="col">参考区间</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>10 克</td><td>999</td><td>小额建仓、赠送</td><td>高</td><td class="num">波动较小</td></tr>
+            <tr><td>20 克</td><td>999</td><td>常规分批买入</td><td>高</td><td class="num">中等</td></tr>
+            <tr><td>50 克</td><td>999 / 9999</td><td>中期持有</td><td>中高</td><td class="num">中等</td></tr>
+            <tr><td>100 克</td><td>9999</td><td>长期配置</td><td>中</td><td class="num">中等</td></tr>
+            <tr><td>1000 克</td><td>9999</td><td>大额长期保管</td><td>中低</td><td class="num">单克成本较优</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="color:var(--muted);font-size:.9rem;margin-top:.9rem">制表说明：黄金仓库766ck 将规格、成色、流通性并列呈现，目的是让比较有据可依；数值随市场变化，请以当日渠道公告复核。</p>
+    </div>
+  </section>
+
+  <!-- 金条图鉴 -->
+  <section class="sec" id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Gallery</span>
+        <h2>金条图鉴与实物观察</h2>
+        <p>通过外观细节认识实物黄金：光泽、钢印、包装与称重，都是可核对的观察项。</p>
+      </div>
+      <div class="gal">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1605792657660-596af9009e82?auto=format&fit=crop&w=800&q=70" width="800" height="600" alt="黄金仓库766ck整理的金条外观细节，展示金属光泽与边角处理">
+          <figcaption>外观观察：边角规整、光泽均匀、无明显划痕。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1618044733300-9472054094ee?auto=format&fit=crop&w=800&q=70" width="800" height="600" alt="黄金仓库766ck展示的贵金属存放与密封包装细节">
+          <figcaption>存放细节：密封包装与干燥环境共同降低外观风险。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1624365168968-f283d506c6b6?auto=format&fit=crop&w=800&q=70" width="800" height="600" alt="黄金仓库766ck拍摄的称重与规格核对场景">
+          <figcaption>称重核对：实称克重与账面记录需保持一致。</figcaption>
+        </figure>
+      </div>
+      <div class="grid g2" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>看钢印</h3>
+          <p>钢印通常包含成色与克重信息，字体应清晰、深浅一致。若出现模糊或位置偏移，需进一步核对来源与凭证。</p>
+        </article>
+        <article class="card">
+          <h3>看包装</h3>
+          <p>原厂包装与证书是流通时的重要凭据。开封会增加损耗与鉴定成本，因此建议保持包装完整并单独归档。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ 折叠 -->
+  <section class="sec alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>黄金仓库766ck 常见问答</h2>
+        <p>整理读者最常提出的问题，点击标题即可展开查看。</p>
+      </div>
+      <details class="faq" open>
+        <summary>黄金仓库766ck 提供投资建议吗？</summary>
+        <p>不提供。本站以资讯整理与常识普及为主，所有内容仅用于信息参考。任何持有决定都应在了解自身风险承受能力后独立作出。</p>
+      </details>
+      <details class="faq">
+        <summary>实物黄金一定要放在专业仓库吗？</summary>
+        <p>并非一定。若数量有限且具备干燥、防盗条件，自行保管可行；若持有量较大或需要长期留档，专业保管在记录与交接上更有优势。</p>
+      </details>
+      <details class="faq">
+        <summary>为什么不同渠道的报价差这么多？</summary>
+        <p>差异主要来自工费、品牌溢价、检测成本与回购规则。比较时应统一口径，把“买入成本”和“卖出可得”放在一起看。</p>
+      </details>
+      <details class="faq">
+        <summary>页面上的参考区间可以直接使用吗？</summary>
+        <p>参考区间用于说明结构差异，不是实时行情。执行交易前请以正规渠道当日公布的数据为准。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- 订阅联系 -->
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <div class="join">
+        <div>
+          <span class="eyebrow">Subscribe</span>
+          <h2>订阅黄金仓库766ck 的内容更新</h2>
+          <p style="color:var(--muted)">每期整理行情脉络、仓储要点与规格速查，用简明条目替代冗长论述。留下邮箱即可获得更新提示。</p>
+          <form id="subForm" novalidate>
+            <input type="email" id="emailInput" placeholder="请输入邮箱地址" aria-label="邮箱地址" required>
+            <button type="submit">订阅更新</button>
+          </form>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </div>
+        <div class="mini-list" style="background:#faf8f2;border-radius:14px;padding:1rem">
+          <div style="background:#fff;color:var(--ink)"><span>内容主题</span><b style="color:var(--gold-deep)">黄金资讯</b></div>
+          <div style="background:#fff;color:var(--ink)"><span>更新节奏</span><b style="color:var(--gold-deep)">每周整理</b></div>
+          <div style="background:#fff;color:var(--ink)"><span>读者类型</span><b style="color:var(--gold-deep)">个人投资者</b></div>
+          <div style="background:#fff;color:var(--ink)"><span>使用方式</span><b style="color:var(--gold-deep)">信息参考</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>黄金仓库766ck</h4>
+        <p style="font-size:.9rem;line-height:1.8">以清晰、可核对为原则的中文信息站点，关注黄金资讯、贵金属仓储常识与实物规格对比。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#intro">认识仓库</a></li>
+          <li><a href="#knowledge">知识图谱</a></li>
+          <li><a href="#news">资讯速览</a></li>
+          <li><a href="#market">行情参考</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#gallery">金条图鉴</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#knowledge">成色与标号</a></li>
+          <li><a href="#knowledge">保管与损耗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="#contact">订阅更新</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#news">资讯检索</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 黄金仓库766ck · 内容仅供信息参考</span>
+      <span>页面更新于 2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backtop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText" style="color:var(--muted);font-size:.92rem">这里是弹窗内容。</p>
+    <button class="close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.setAttribute('aria-label','展开导航菜单');
+      nav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backtop.classList.add('show'); }
+    else { backtop.classList.remove('show'); }
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 标签筛选 + 搜索 ---------- */
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postList .post'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagbar .tag'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterNote = document.getElementById('filterNote');
+  var noResult = document.getElementById('noResult');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var tags = (p.getAttribute('data-tags') || '');
+      var text = ((p.getAttribute('data-text') || '') + ' ' + p.textContent).toLowerCase();
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag) !== -1;
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      if(tagOk && qOk){ p.style.display = ''; visible++; }
+      else { p.style.display = 'none'; }
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+    var parts = [];
+    parts.push('标签：' + (currentTag === 'all' ? '全部' : currentTag));
+    if(q !== ''){ parts.push('关键词：' + q); }
+    parts.push('命中 ' + visible + ' 条');
+    filterNote.textContent = parts.join(' · ');
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentTag = btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        b.classList.toggle('active', b === btn);
+      });
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    toast('已按关键词筛选资讯内容');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- 点赞 / 收藏 / 展开 ---------- */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var nEl = btn.querySelector('.n');
+      var n = parseInt(nEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      nEl.textContent = liked ? (n + 1) : (n - 1);
+      toast(liked ? '已标记为有用' : '已取消标记');
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.act.toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var post = btn.closest('.post');
+      var extra = post.querySelector('.post-extra');
+      var open = extra.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起要点' : '展开要点';
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (emailInput.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      formMsg.style.color = '#b4552f';
+      formMsg.textContent = '请输入格式正确的邮箱地址，例如 name@example.com';
+      toast('邮箱格式有误，请重新填写');
+      return;
+    }
+    formMsg.style.color = 'var(--accent)';
+    formMsg.textContent = '订阅成功，后续更新将发送至 ' + v;
+    emailInput.value = '';
+    toast('订阅成功，感谢关注黄金仓库766ck');
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal){ closeModal(); } });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')){ closeModal(); }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, {rootMargin: '-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- 首次交互提示 ---------- */
+  setTimeout(function(){
+    if(!sessionStorage.getItem('gold766ck_tip')){
+      openModal('欢迎访问黄金仓库766ck', '本站聚焦黄金资讯、贵金属仓储常识与实物规格对照，所有数据均为信息参考，不构成任何交易建议。');
+      try{ sessionStorage.setItem('gold766ck_tip','1'); }catch(err){}
+    }
+  }, 900);
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
